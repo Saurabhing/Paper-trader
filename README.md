@@ -103,6 +103,13 @@ requirements.txt                 # Python dependencies
 
 Steps are auto-discovered from your `steps/` or `src/` directories - no manual registration required.
 
+## 📌 Credits
+
+This project was inspired and supported by:
+
+[![Motia](https://img.shields.io/badge/Motia-Framework-blue)](https://github.com/motiadev/motia)
+[![WeMakeDevs](https://img.shields.io/badge/WeMakeDevs-Community-green)](https://github.com/WeMakeDevs)
+
 ## Learn More
 
 - [Documentation](https://motia.dev/docs) - Complete guides and API reference
