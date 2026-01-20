@@ -3,8 +3,7 @@
 # Rahul Kumar (@rahulcoodes)
 # Saurabh Kumar (@Saurabhing)
 # Certification of Participation
-![Alt text](C:\Users\rahul\Downloads\Motia Certificates_page-0001.jpg)
-
+![Alt text](Motia Certificates_page-0001.jpg)
 
 A Motia project created with the **multi-language** starter template (TypeScript + Python).
 
